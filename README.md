@@ -1,2 +1,139 @@
-# Employee-Management-Platform
-Employee Management Platform – Full-stack MERN application for managing faculty hiring workflows with multi-role dashboards (HR, Staff, Reviewer, Signer, Admin), digital signatures, PDF generation, and bilingual support (English/Arabic).
+# 👥 Employee Management Platform
+A comprehensive university faculty hiring management system with multi-role dashboards, digital signatures, PDF generation, and bilingual support. Built as a full-stack MERN application.
+
+# ✨ Features
+
+## Role-Based Dashboards
+
+Role	Capabilities
+
+HR	Add employees, assign forms, track submissions, export data
+
+Staff	Complete assigned forms, upload documents, submit for review
+
+Reviewer	Review submitted forms, approve/reject with feedback
+
+Signer	Add digital signatures to approved forms, download signed PDFs
+
+Admin	Manage all users, system configuration
+
+## Core Features
+
+Multi-role authentication (JWT-based)
+
+Bilingual support (English / Arabic with RTL layout)
+
+Digital signature canvas with position placement
+
+PDF generation for signed forms with professional formatting
+
+Excel export for all employee data
+
+Form templates for hiring and review processes
+
+Watermark tracking showing who filled each section
+
+Real-time status tracking (draft → submitted → under review → approved/rejected → signed)
+
+# 🛠️ Tech Stack
+
+## Backend
+
+| Technology | Purpose |
+|------------|---------|
+| Node.js + Express | REST API server |
+| MongoDB + Mongoose | Database & ODM |
+| JWT | Authentication |
+| bcryptjs | Password hashing |
+| PDFKit | PDF generation |
+| ExcelJS | Excel export |
+| Multer | File upload handling |
+
+## Frontend
+
+| Technology | Purpose |
+|------------|---------|
+| React 18 | UI framework |
+| Material-UI (MUI) | Component library |
+| Axios | API calls |
+| React Router v6 | Navigation |
+| i18next | Internationalization |
+| React Toastify | Notifications |
+| Signature Canvas | Digital signature drawing |
+
+# 📂 Project Structure
+
+```
+employee-management-platform/
+├── backend/
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── employeeController.js
+│   │   ├── formController.js
+│   │   ├── reviewerController.js
+│   │   └── userController.js
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   └── roleMiddleware.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Employee.js
+│   │   └── Form.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── employeeRoutes.js
+│   │   ├── formRoutes.js
+│   │   ├── reviewerRoutes.js
+│   │   └── signerRoutes.js
+│   ├── server.js
+│   └── package.json
+│
+└── frontend/
+    ├── src/
+    │   ├── components/
+    │   │   ├── HiringForm.js
+    │   │   ├── ReviewerForm.js
+    │   │   ├── SignatureCanvas.js
+    │   │   ├── ProtectedRoute.js
+    │   │   └── Watermark.js
+    │   ├── pages/
+    │   │   ├── FrontendLogin.js
+    │   │   ├── BackendLogin.js
+    │   │   ├── HRDashboard.js
+    │   │   ├── StaffDashboard.js
+    │   │   ├── ReviewerDashboard.js
+    │   │   ├── SignerDashboard.js
+    │   │   └── AdminDashboard.js
+    │   ├── contexts/
+    │   │   ├── AuthContext.js
+    │   │   └── LanguageContext.js
+    │   ├── i18n.js
+    │   ├── App.js
+    │   └── index.js
+    └── package.json
+```
+
+# 🚀 How It Works
+
+## Workflow
+```
+1. HR creates employee account and assigns forms
+2. Staff fills out assigned forms and submits
+3. Reviewer evaluates submission (approve/reject with feedback)
+4. If approved → Signer adds digital signature
+5. System generates signed PDF for download
+6. If rejected → Form returns to HR for revision
+```
+
+## Authentication Flow
+```
+Frontend Login (HR & Staff) → Select university + credentials
+
+Backend Login (Admin, Reviewer, Signer) → Direct credentials
+```
+
+# 📸 Screenshots
+
+<img width="1920" alt="frontend/login" src="https://github.com/user-attachments/assets/f2312d40-5b44-4ab3-9289-aef36b2b6a8e" />
+
+
