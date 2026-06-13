@@ -136,4 +136,15 @@ Backend Login (Admin, Reviewer, Signer) → Direct credentials
 
 <img width="1920" alt="frontend/login" src="https://github.com/user-attachments/assets/f2312d40-5b44-4ab3-9289-aef36b2b6a8e" />
 
+<img width="1920" alt="frontend/hr/listpage/1" src="https://github.com/user-attachments/assets/31799abd-2ebc-4bb3-991d-8888fd503121" />
+
+<img width="1920" alt="frontend/hr/add" src="https://github.com/user-attachments/assets/222ce725-ad6d-47cf-bfbc-3bd59f7f5a22" />
+
+<img width="1920" alt="frontend/hr/listpage/2" src="https://github.com/user-attachments/assets/25595e52-e894-43b2-a43c-7eb9aeb7f3fb" />
+
+<img width="1920" alt="frontend/hr/listpage/addform" src="https://github.com/user-attachments/assets/5bb928a7-2280-4ca3-bcde-4722e7bf856c" />
+
+<img width="1920" alt="frontend/hr/listpage/addform/1" src="https://github.com/user-attachments/assets/57403654-0377-4a3e-988a-2544c0e77945" />
+
+<img width="1920" alt="frontend/hr/listpage/3" src="https://github.com/user-attachments/assets/6b60002c-b2bc-4a70-b39f-55f8d9b167d3" />
 
